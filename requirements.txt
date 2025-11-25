@@ -1,0 +1,21 @@
+# PyTorch with CUDA 12.x support for RTX 5090
+torch>=2.4.0
+torchvision
+torchaudio
+
+# Transformers and training
+transformers>=4.46.0
+datasets>=2.14.0
+accelerate>=0.34.0
+peft>=0.13.0
+
+# Optimization libraries
+bitsandbytes>=0.44.0
+scipy
+scikit-learn
+
+# Monitoring and utilities
+wandb  # for logging, optional
+tqdm
+sentencepiece  # for tokenizer support
+triton-windows  # for Windows CUDA optimizations
